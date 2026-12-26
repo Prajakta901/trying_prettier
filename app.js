@@ -3,7 +3,7 @@ const app = express();
 
 app.get('/', (req, res) => {
   let msg = 'iurhtguher';
-  res.send(msg + unintentionalLintFailure);
+  res.send(msg);
 });
 
 module.exports = app;
